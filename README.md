@@ -27,10 +27,6 @@ I’m especially interested in building practical business tools, automation sys
 
 ## Featured Projects
 
-- `fullstack-crud-app`
-- `property-management-system`
-- `vue-frontend-practice`
-- `spring-boot-rest-api`
 
 ---
 
